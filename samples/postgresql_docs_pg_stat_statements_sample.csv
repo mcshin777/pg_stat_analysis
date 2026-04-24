@@ -1,0 +1,6 @@
+query,calls,total_exec_time,mean_exec_time,rows
+"UPDATE pgbench_branches SET bbalance = bbalance + $1 WHERE bid = $2",3000,25565.855387,8.521951795666667,3000
+"UPDATE pgbench_tellers SET tbalance = tbalance + $1 WHERE tid = $2",3000,20756.669379,6.918889793,3000
+"copy pgbench_accounts from stdin",1,291.865911,291.865911,100000
+"UPDATE pgbench_accounts SET abalance = abalance + $1 WHERE aid = $2",3000,271.232977,0.09041099233333333,3000
+"alter table pgbench_accounts add primary key (aid)",1,160.588563,160.588563,0
